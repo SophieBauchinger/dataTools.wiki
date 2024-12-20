@@ -6,12 +6,12 @@ See here for a structure of the repository. There are two main parts of this mod
 
 ```
 dataTools
-│     dictionaries.py
-│     tools.py
-│     coordinates.csv
-│     instr_vars_per_ID.csv
-│     instruments.csv
-│     substances.csv
+│  dictionaries.py
+│  tools.py
+│  coordinates.csv
+│  instr_vars_per_ID.csv
+│  instruments.csv
+│  substances.csv
 |
 ├── data
 │     _global.py
