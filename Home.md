@@ -1,5 +1,10 @@
 Welcome to the dataTools wiki!
 
+See here for a structure of the repository. There are two main parts of this module: 
+1. Data extraction, handling and manipulation
+2. Plotting 
+
+```
 dataTools
 │     dictionaries.py
 │     tools.py
@@ -27,5 +32,5 @@ dataTools
      | start_dates_per_flight.pkl
      | variables_per_instrument.pkl
      └─── reference_data
-
+```
     
